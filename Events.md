@@ -25,7 +25,7 @@ event is not deleted and it can be re-opened from admin-panel.
 - The list fields can be customised for printing purposes
 - Anyone can subscribe to calendar events (iCalendar api)
 
-## Data model
+## Data models
 
 ### Event
 
