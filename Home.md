@@ -2,6 +2,8 @@
 
 ## General information
 
+Please refer to the [CONTRIBUTING](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/blob/master/CONTRIBUTING.md) before working on the project.
+
 Please refer to the [README](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/blob/master/README.md) for setting up the project locally.
 
 # Requirements
