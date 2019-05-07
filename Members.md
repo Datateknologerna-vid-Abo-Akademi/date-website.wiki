@@ -28,5 +28,5 @@
 | zip_code                   |CharField            |max_length=5, blank=True                     |
 | city                       |CharField            |max_length=30, blank=True                    |
 | country                    |CharField            |max_length=30, default='Finland', blank=True)|
-| membership_type            |IntegerField         |[MEMBERSHP_TYPES](#membership_types), default=FRESHMAN|
+| membership_type            |IntegerField         |[MEMBERSHP_TYPES](#membershp_types), default=FRESHMAN|
 | is_active                  |BooleanField         |default=True                                 |
