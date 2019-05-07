@@ -1,5 +1,4 @@
 * [Home](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki)
-* [Contributing](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Contributing)
 * [Feature requests](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Feature-requests)
 * [Models](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Models)
 * [Settings](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Settings)
