@@ -52,7 +52,7 @@ event is not deleted and it can be re-opened from admin-panel.
 
 ### EventRegistrationForm
 
-Model for a field in a registration form. Event _can have many_ EventRegistrationForm.
+Model for a field in a registration form. [Event](#event) _can have many_ [EventRegistrationForm](#eventRegistrationForm).
 
 |Field name                  |Type                 |Attributes                                  |Description
 |----------------------------|---------------------|--------------------------------------------|------
@@ -66,15 +66,14 @@ Model for a field in a registration form. Event _can have many_ EventRegistratio
 
 ### EventAttendees
 
-|Field name                  |Type                 |Attributes                                  |Description
-|----------------------------|---------------------|--------------------------------------------|------
-||||
-||||
-||||
-event = models.ForeignKey(Event, verbose_name='Event', on_delete=models.CASCADE)
-attendee_nr = models.PositiveSmallIntegerField(_('#'))
-user = models.CharField(_('Namn'), blank=False, max_length=255)
-email = models.EmailField(_('E-postadress'), blank=False, null=True)
-preferences = JSONField(_('Svar'), default=list, blank=True)
-anonymous = models.BooleanField(_('Anonymt'), default=False)
-time_registered = models.DateTimeField(_('Registrerad'))
+Model for attendee registered to an event. [Event](#event) _can have many_ [EventAttendees](#eventAttendees).
+
+|Field name                  |Type                     |Attributes                 |Description
+|----------------------------|-------------------------|---------------------------|------
+|event                       |[Event](#event)          |__ForeignKey__             |Event object
+|attendee_nr                 |PositiveSmallIntegerField|                           |Running number for registered attendees
+|user                        |CharField                |blank=False, max_length=255|Attendee name
+|email                       |EmailField               |blank=False, null=True     |Attendee email
+|preferences                 |JSONField                |default=list, blank=True   |Registered answers to questions defined by the events' EventRegistrationForm
+|anonymous                   |BooleanField             |default=False              |Is the name displayed publicly
+|time_registered             |DateTimeField            |                           |
