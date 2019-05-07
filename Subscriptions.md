@@ -2,9 +2,9 @@
 
 - Administrators and those with rights can define subscriptions
   1. Definable fields are the price, subscription length (time and scale)
-- Subscriptions are products, SubscriptionPayment entries define subscription activity
+- [Subscriptions](#subscription) are products, [SubscriptionPayment](#subscriptionpayment) entries define subscription activity
 - Administrators and those with rights can create subscription payments for users.
-  1. The user gets an active subscription accordingly to the Subscription
+  1. The user gets an active subscription accordingly to the [Subscriptions](#subscription)
   2. Paid amount and expiration date is stored for historical reasons in case subscription price changes
 
 ## Data models
