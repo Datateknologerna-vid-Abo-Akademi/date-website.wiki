@@ -16,7 +16,7 @@ If for some reason Postgres is switched out, the settings for defining the datab
 
 ### Modules
 
-The updated list of dependent modules are found [here](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/blob/master/requirements.txt)
+The updated list of dependent modules are found [here](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/blob/master/requirements.txt).
 
 There are a couple of ways to add a new depency, but keep in mind that they may cause unnecessary bloat. 
 
