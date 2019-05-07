@@ -1,6 +1,7 @@
 * [Home](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki)
 * [Feature requests](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Feature-requests)
 * [Models](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Models)
+  - [Events](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Events)
 * [Settings](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Settings)
 * [Tests](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Tests)
   - [Archive](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Archive-tests)
