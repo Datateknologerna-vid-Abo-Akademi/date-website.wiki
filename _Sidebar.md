@@ -4,6 +4,7 @@
   - [Archive](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Archive)
   - [Events](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Events)
   - [Members](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Members)
+  - [News](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/News)
   - [Subscription](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Subscriptions#subscription)
 * [Settings](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Settings)
 * [Tests](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Tests)
