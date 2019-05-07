@@ -3,6 +3,7 @@
 * [Models](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Models)
   - [Events](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Events)
   - [Members](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Members)
+  - [Subscription](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Subscriptions#subscription)
 * [Settings](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Settings)
 * [Tests](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Tests)
   - [Archive](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Archive-tests)
