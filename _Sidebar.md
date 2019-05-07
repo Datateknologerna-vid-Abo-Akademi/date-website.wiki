@@ -4,5 +4,6 @@
 * [Models](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Models)
 * [Settings](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Settings)
 * [Tests](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Tests)
+  - [Archive](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Archive-tests)
   - [Events](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Events-tests)
   - [News](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/News-tests)
