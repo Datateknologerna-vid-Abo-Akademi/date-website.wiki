@@ -1,0 +1,27 @@
+# URL endpoints
+
+- Admin
+  - `admin/`
+- Archive
+  - `pictures/`
+  - `documents/`
+  - `{collection id}/`
+  - `{collection id}/edit`
+  - `{collection id}/edit/remove/{file id}`
+  - `archive/{collection id}`
+  - `upload/`
+  - `cleanMedia/`
+  - 
+- Events
+  - `events/`
+  - `events/{slug}`
+  - `events/feed`
+- News
+  - `news/`
+  - `news/feed`
+  - `news/articles/{slug}`
+  - `news/articles/{slug}/{section}`
+  - `news/{author}`
+- Static/media-files
+  - `static/`
+  - `media/`
