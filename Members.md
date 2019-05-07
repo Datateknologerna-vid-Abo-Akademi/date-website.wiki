@@ -6,7 +6,7 @@
 - User can be given rights to various admin pages with group memberships
 
 
-## Data model
+## Data models
 
 ### MEMBERSHP_TYPES
 
