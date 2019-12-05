@@ -50,7 +50,7 @@ Följande personer har arbetat på följande grejer:
 
 *Jimmy Fagerholm*
 
- - UI-grejer
+ - UI, webbdesign
  - arkiv
 
 *Otto Söderholm*
@@ -59,5 +59,6 @@ Följande personer har arbetat på följande grejer:
  - prenumerationer (medlemsavgifter)
 
 *Otto Siikasmaa*
+
  - nyheter
  - evenemang
