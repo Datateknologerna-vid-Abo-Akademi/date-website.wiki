@@ -34,7 +34,7 @@
  - Jimmy är projektledare
  - Oskar utreder LDAP auth
  - Kevin ska lägga upp en live-version av antingen *master* eller *develop*
- - Jimmy talar med KK's och Dates styssar ang. KK's hemsida och möjligt arvode
+ - Jimmy talar med styssen ang. KK's hemsida och möjligt arvode
  - Alla får igång en utvecklingsmiljö åt sig själv
  - Alla code reviewar en modul eller två, minns att skriva ner något också!
 
