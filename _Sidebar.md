@@ -12,3 +12,4 @@
   - [Archive](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Archive-tests)
   - [Events](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Events-tests)
   - [News](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/News-tests)
+* [Meetings](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Meetings)
