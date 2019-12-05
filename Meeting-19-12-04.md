@@ -26,8 +26,8 @@
 
 ### Tidtabell
  
- Sprint #1 [Sprint-19-12](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/projects/5) -> 19.12.2019
- MVP -> **Deadline 29.2.2020**, p.g.a. att KK vill ha en ny hemsida till wappen, annars tänker de göra egen hemsida
+ - Sprint #1 [Sprint-19-12](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/projects/5) -> 19.12.2019
+ - MVP -> **Deadline 29.2.2020**, p.g.a. att KK vill ha en ny hemsida till wappen, annars tänker de göra egen hemsida
 
 ### Vem tog ansvar för vad (fyll i i efterskott om du vill)
 
