@@ -9,7 +9,7 @@
  - Möten på discord, eller i knasliet
  - Uppföljning på github
  - Github wiki för protokoll och dokumentation
- - Kommunikation med styrelsen
+ - Kommunikation med styrelsen... sköts om det behövs av de som känner styrelsen :)
 
 
 ### Projektets krav
