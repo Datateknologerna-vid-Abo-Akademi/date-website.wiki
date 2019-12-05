@@ -1,7 +1,7 @@
-[Sprint: Sprint-19-12](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/projects/5)
-[Milestone: Sprint-19-12 deadline](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/milestone/3)
+ - [Sprint: Sprint-19-12](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/projects/5)
+ - [Milestone: Sprint-19-12 deadline](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/milestone/3)
 
-# Mötesanteckningar
+# Mötesanteckningar (4.12.2019) 
 
 ### Möten, kommunikation
 
