@@ -13,3 +13,4 @@
   - [Events](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Events-tests)
   - [News](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/News-tests)
 * [Meetings](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Meetings)
+  - [4.12.2019](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Meeting-19-12-04)
