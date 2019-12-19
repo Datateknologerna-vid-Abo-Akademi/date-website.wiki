@@ -54,5 +54,6 @@ Download or make a copy of this checklist and include it in your code review.
 - [ ] Data structures and units of measurement are explained  
 
 ## Security
-- [ ] All data inputs are checked (for the correct type, length/size, format, and range) if needed  - [ ] Invalid parameter values handled such that exceptions are not thrown
-- [ ] No sensitive information is logged or visible in a stacktrace
+- [ ] All data inputs are checked (for the correct type, length/size, format, and range)  
+- [ ] Invalid parameter values handled such that exceptions are not thrown  
+- [ ] No sensitive information is logged or visible in a stacktrace  
