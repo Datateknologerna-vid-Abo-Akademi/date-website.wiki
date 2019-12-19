@@ -32,7 +32,7 @@ Download or make a copy of this checklist and include it in your code review.
 - [ ] Null/None are not returned from any method  
 - [ ] No object exists longer than necessary  
 - [ ] Design patterns if used are correctly applied
-- [ ] The [Law of Demeter](https://stackoverflow.com/questions/14718998/law-of-demeter-the-pragmatic-programmer) is not violated
+- [ ] The [Law of Demeter](https://stackoverflow.com/questions/14718998/law-of-demeter-the-pragmatic-programmer) is not violated (optional)
 - [ ] Methods return early without compromising code readability  
 
 ## Documentation
