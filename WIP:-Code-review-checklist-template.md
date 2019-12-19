@@ -31,7 +31,8 @@ Download or make a copy of this checklist and include it in your code review.
 - [ ] using `with open(...)`  
 - [ ] Null/None are not returned from any method  
 - [ ] No object exists longer than necessary  
-- [ ] Design patterns if used are correctly applied  
+- [ ] Design patterns if used are correctly applied
+- [ ] The [Law of Demeter](https://en.wikipedia.org/wiki/Law_of_Demeter) is not violated
 - [ ] Methods return early without compromising code readability  
 
 ## Documentation
