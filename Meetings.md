@@ -1,6 +1,6 @@
 ### Latest meeting
 
-https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Meeting-19-12-19
+### [19.12.2019](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Meeting-19-12-19)
 
 ## Meetings
 
