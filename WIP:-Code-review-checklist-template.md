@@ -58,3 +58,6 @@ Download or make a copy of this checklist and include it in your code review.
 - [ ] All data inputs are checked (for the correct type, length/size, format, and range)  
 - [ ] Invalid parameter values handled such that exceptions are not thrown  
 - [ ] No sensitive information is logged or visible in a stacktrace  
+
+## Further implementations
+- Freeform text, what is missing, what could be added, what is unnecessary?
