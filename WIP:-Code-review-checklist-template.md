@@ -36,7 +36,7 @@ Download or make a copy of this checklist and include it in your code review.
 - [ ] Methods return early without compromising code readability  
 
 ## Documentation
-- [ ] All methods are commented in clear language  
+- [ ] Public methods are commented in clear language (if seen necessary) 
   - e.g
     ```
     def method(param1, param2=None):
@@ -45,7 +45,7 @@ Download or make a copy of this checklist and include it in your code review.
 
     param1 (int): the first parameter
     param2 (:obj: 'str', optional): The second parameter
-    Returns bool: True is successful, False otherwise. 
+    Returns bool: True if successful, False otherwise. 
     """
     ```
 - [ ] Comments exist and describe rationale or reasons for decisions in code  
