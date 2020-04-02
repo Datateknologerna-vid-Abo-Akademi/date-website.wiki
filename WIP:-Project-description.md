@@ -24,6 +24,7 @@ The QA branch should be up-to-date with https://QA.datateknologerna.org where we
 ### Production  
 
 This is our production branch; this branch should match our production version. This is also a protected branch and each commit needs to come through a pull request. A pull request needs at least one accepted review before it can be merged. 
+Production version is located at https://www.datateknologerna.org
 
 ## How to access server  
 
