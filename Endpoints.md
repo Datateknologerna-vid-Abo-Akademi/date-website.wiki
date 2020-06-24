@@ -10,8 +10,6 @@
   - `{collection id}/edit/remove/{file id}`
   - `archive/{collection id}`
   - `upload/`
-  - `cleanMedia/`
-  - 
 - Events
   - `events/`
   - `events/{slug}`
