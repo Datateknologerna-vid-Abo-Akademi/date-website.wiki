@@ -19,3 +19,4 @@
   - [19.12.2019](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Meeting-19-12-19)
 * Troubleshooting  
   - [Migration problems](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/No-migrations-to-apply---cannot-find-database-table)
+* [Future Plans](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website/wiki/Future-Plans)
