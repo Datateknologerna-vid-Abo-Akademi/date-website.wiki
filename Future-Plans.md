@@ -21,7 +21,7 @@ The application could be built almost the same way as our current events, but co
 
 * Payment system
 
-We could have some kind of option to pay membership and events through the website?
+We could have some kind of option to pay membership and events through the website? Membership could this way be updated automatically after it has been paid.
 
 ### Decoupled frontend/backend
 
