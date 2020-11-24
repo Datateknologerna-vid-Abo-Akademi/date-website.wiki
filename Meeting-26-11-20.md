@@ -101,7 +101,7 @@ hint: scroll down to the first example
  '<int:blog_id>/'   # Detail
 ```
 
-### Views
+### 3.3 Views
 
 ```python
 """
@@ -116,7 +116,7 @@ def detailed(request, blog_id):
     ...
 ```
 
-### Html
+### 3.4 Html
 
 ```bash
 views/module_name/
@@ -165,7 +165,7 @@ views/module_name/
 </body>
 ```
 
-### Admin
+### 3.5 Admin
 ```Python
 """
 Admin.py
@@ -178,7 +178,7 @@ from .models import Blog, Comment
 admin.site.register(Blog)
 admin.site.register(Comment)
 ```
-### Tests
+## 4. Tests
 Professional developers LOVE to writes tests! (thats why we haven't done any..)
 
 Here is how you run tests:
@@ -192,7 +192,7 @@ Here is how you run tests:
 > docker-compose web python /code/manage.py test module_name
 ```
 
-### Let's go over some basic tests
+### 4.1 Let's go over some basic tests
 
 ```python
 # Tests in Django are pretty simple, but it's tedious to test each and every single method.. anyways, let's go over some simple tests for our module
@@ -255,7 +255,7 @@ Even more tests.
 ```
 
 ---
-## Summary
+## 5. Summary
 
 **Congratulations!** You have now created your first module in our project. 
 
@@ -268,7 +268,7 @@ You now know the following things:
 - How to register each model on the admin page
 - How to test your modules
 
-
+---
 
 ### End note: 
 Please feel free to implement this model with more features. Style it with your own styles. Maybe fancy javascript animations?
