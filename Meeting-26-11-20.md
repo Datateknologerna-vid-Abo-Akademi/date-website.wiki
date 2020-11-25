@@ -86,8 +86,14 @@ class Comment:
 Remember, after you make changes to your models.py file you will have to make migrations.
 Run the following command  
 `date-makemigrations`  
+
+Did you notice your migrations were not created by the previous command?
+That might be because you haven't registered your module to the settings file.  
+>  In your settings.py file. Under installed apps, register your module by name.
+
 Django requires you to migrate after you have altered your migrations. Luckily our commands have this step built-in.  
 To migrate run `date-start`. 
+
 
 ### 3.2 urls
 
