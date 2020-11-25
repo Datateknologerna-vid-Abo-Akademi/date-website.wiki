@@ -244,6 +244,9 @@ Extend your tests with one more.
 Even more tests.
 
 ```python
+...
+from datetime import datetime
+
     def test_was_published_recently_with_old_post(self):
         """
         was_published_recently() returns False for blog posts whose pub_date
