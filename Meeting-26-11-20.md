@@ -33,13 +33,13 @@ This is the basic structure of a Django module. Not all the files have been gene
 
 ```bash
 module_name/
-    ├─ migrations/               # Ignore this one, for as long as possible
-    ├─ static/                   # User defined static files
-    |    └─ module_name/         # Note 'module_name'
+    ├─ migrations/              # Ignore this one, for as long as possible
+    ├─ static/                  # User defined static files
+    |    └─ module_name/        # Note 'module_name'
     |           ├─ css          # Used defined css
     |           ├─ js           # User defined javascript
     |           └─ ...          # vendors etc.
-    ├─ templates/                # Html/admin pages 
+    ├─ templates/               # Html/admin pages 
     |    ├─ admin/module_name/  # Custom admin pages/modules
     |    └─ module_name/        # Note 'module_name' inside templates
     ├─ __init__.py              # Python module init file, ignore this
@@ -148,7 +148,7 @@ views/module_name/
     <h1>Forward</h1>
     <div>
         {% for blog in all_blogs %} <!-- Django syntax -->
-            <a href="{% url 'detail' blog.id %}"><h3>{{ blog.title }}</h3></a>
+            <a href="{% url 'blog:detail' blog.id %}"><h3>{{ blog.title }}</h3></a>
             <p>{{ blog.summary }}</p>
         {% endfor %}
     </div>
