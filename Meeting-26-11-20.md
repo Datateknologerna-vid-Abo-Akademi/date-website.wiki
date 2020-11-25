@@ -9,9 +9,12 @@ This gist is for a dummy project to get started with Django development.
 
 ---
 # 2. Let's get started (read this before you start implementing)
-You will be creating a copy of our extingushed but still existing blog [Forward](https://date.abo.fi/forward/). 
+You will be creating a copy of our extinguished but still existing blog [Forward](https://date.abo.fi/forward/). 
 
+We are going to implement a new feature. Therefore, we want to create a new GitHub branch.  
+`git checkout -b feature/your_branch`
 
+Very seldomly you want to make changes directly to develop or any other branch. The best practices with Git is to always create a new branch and then create a pull request.
 
 ### 2.1 Create a new module
 
@@ -26,7 +29,7 @@ This should have created a new module inside our project.
 
 
 ### 2.2 structure
-This is the basic structure of a Django module. Not all the files has been generated, you can create the files first when you need them.
+This is the basic structure of a Django module. Not all the files have been generated, you can create the files first when you need them.
 
 ```bash
 module_name/
@@ -53,12 +56,12 @@ module_name/
 ## 3 Django files and their functions
 
 ### 3.1 Models
-In this file you will define your database tables. each class corresponds to a table in our database. Furthermore, we can define functions and methods to query our data and filter each field 
+In this file, you will define your database tables. each class corresponds to a table in our database. Furthermore, we can define functions and methods to query our data and filter each field 
 
 ```python
 # imports...
 
-class Blog(models.Model): # models.Model indicated that this is a table in our db
+class Blog(models.Model): # models.Model indicated that this is a table in our DB
     title           # Char field
     pub_date        # Date field
     body            # Text field
@@ -83,9 +86,9 @@ class Comment:
 
 ### 3.2 urls
 
-In urls.py you define your enpoints.
+In urls.py you define your endpoints.
 
-For this file I want you to have a look at Django's documentation, it's a greate place to fine information about methods and best practices. [Django documentation](https://docs.djangoproject.com/en/3.1/topics/http/urls/)
+For this file I want you to have a look at Django's documentation, it's a great place to find information about methods and best practices. [Django documentation](https://docs.djangoproject.com/en/3.1/topics/http/urls/)
 
 hint: scroll down to the first example
 ```bash
@@ -93,7 +96,7 @@ hint: scroll down to the first example
     urls.py
     
     Routes your requests to a given endpoint.
-    Remember to register your app/urls in the base urls (core/urls.py)
+    Remember to register your app/urls in the base URLs (core/urls.py)
 
 """
 
@@ -179,7 +182,7 @@ admin.site.register(Blog)
 admin.site.register(Comment)
 ```
 ## 4. Tests
-Professional developers LOVE to writes tests! (thats why we haven't done any..)
+Professional developers LOVE to writes tests! (that's why we haven't done any..)
 
 Here is how you run tests:
 
@@ -215,7 +218,7 @@ class BlogModelTests(TestCase):
 
 Extend your tests with one more.
 ```python
-    # Test 2. Return if given object was published recently
+    # Test 2. Return if the given object was published recently
     def test_blog_published_recently(self):
         # 30 days in the future = Not published yet.
         future_time = timezone.now() + datetime.timedelta(days=30)
@@ -251,19 +254,33 @@ Even more tests.
 ```python
 # Your turn to implement some tests for the comments. Use 10-15 minutes on defining your tests. 
 
-# You dont have to write them! but atleast make empty test functions.  
+# You won't have to write the test! but at least make empty test functions.  
 ```
+## 5. Creating a pull request for your new feature
+
+Once your feature is completed it's time to merge it onto our QA branch (develop) for testing. 
+
+These steps are straight forward.
+
+1. Commit your changes
+  - `git add .`
+  - `git status` check that no unwanted files have been staged.
+  - `git commit -m "<YOUR MESSAGE>"`
+  - `git push -u origin feature/your_branch`
+2. Check your feature on [GitHub](https://github.com/Datateknologerna-vid-Abo-Akademi/date-website)
+3. Create a pull request from `feature/your_branch` -> `develop`
+  - Mark a person to review your PR, this is also considered good practice when working in a team with Git.
 
 ---
-## 5. Summary
+## 6. Summary
 
 **Congratulations!** You have now created your first module in our project. 
 
 You now know the following things:
-- How to create a django module
+- How to create a Django module
 - How URL routing works
 - How you define models
-- How to refere these models in our views
+- How to refer these models in our views
 - How to write Django Syntax on your HTML pages 
 - How to register each model on the admin page
 - How to test your modules
