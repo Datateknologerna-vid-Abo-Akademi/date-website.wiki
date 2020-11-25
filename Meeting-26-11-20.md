@@ -83,6 +83,11 @@ class Comment:
     pub_date        # Date field
 
 ```
+Remember, after you make changes to your models.py file you will have to make migrations.
+Run the following command  
+`date-makemigrations`  
+Django requires you to migrate after you have altered your migrations. Luckily our commands have this step built-in.  
+To migrate run `date-start`. 
 
 ### 3.2 urls
 
