@@ -145,6 +145,7 @@ views/module_name/
     ...
 </head>
 <body>
+    <h1>Forward</h1>
     <div>
         {% for blog in all_blogs %} <!-- Django syntax -->
             <a href="{% url 'detail' blog.id %}"><h3>{{ blog.title }}</h3></a>
