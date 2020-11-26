@@ -204,7 +204,7 @@ Here is how you run tests:
 > python manage.py test module_name
 
 # with our docker-compose
-> docker-compose web python /code/manage.py test module_name
+> docker-compose run web python /code/manage.py test module_name
 ```
 
 ### 4.1 Let's go over some basic tests
