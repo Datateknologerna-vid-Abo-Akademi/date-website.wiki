@@ -164,7 +164,7 @@ views/module_name/
 <body>
     <div>
         <h1>{{ blog.title }}</h1>
-        <p>{{ blog.summary}}</p>
+        <p>{{ blog.summary }}</p>
         <p> {{ blog.pub_date_pretty }}</p> <!-- FIX ME! -->
     </div>
     <div>
